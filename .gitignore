@@ -1,0 +1,30 @@
+# Maven
+target/
+
+# App under test
+*.apk
+apps/
+
+# Generated test artifacts
+**/screenshots/
+*.log
+*.log.*
+
+# IDE / editor
+.idea/
+*.iml
+.vscode/
+.metals/
+.bloop/
+.scala-build/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# OS / local
+*.tmp
+*.bak
+.classpath
+.project
+.settings/
